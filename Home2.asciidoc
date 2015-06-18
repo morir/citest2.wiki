@@ -1,0 +1,6 @@
+```java
+new class()
+{
+    add++;
+}
+```
